@@ -1,0 +1,8 @@
+Conversion by Variant
+          sum   count      rate
+variant                        
+A        2854   99768  0.028606
+B        3418  100232  0.034101
+
+Z-statistic: -7.0493
+P-value: 0.000000
